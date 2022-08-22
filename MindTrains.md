@@ -63,3 +63,8 @@ MindTrains offers a different approach to more traditional methods by offering a
 For older children, a possible future development could include a route to learning more formal programming languages through automatic translation of track ‘programs’ into Basic, Java or C.
 
 The overall aim of the system being to redress the balance between the programming ‘haves’ and ‘have nots’ by equipping users with the right cognitive equipment to enable them to develop this skill further in later life should they so wish.
+
+# More
+
+See https://mindtrains.tumblr.com/
+
